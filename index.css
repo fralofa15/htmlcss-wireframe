@@ -9,8 +9,18 @@ body{
     margin: auto;
 }
 
+#titolo{
+    border-bottom: 2px solid black;
+    padding: 10px 5px;
+}
+
 .articolo{
     border: 2px solid black;
     padding: 10px;
     margin: 20px 50px;
+}
+
+#fondo{
+    border-top: 2px solid black;
+        padding: 10px 5px;
 }
